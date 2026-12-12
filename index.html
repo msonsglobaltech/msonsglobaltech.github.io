@@ -4,60 +4,692 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mathur & Sons Global Technologies</title>
+
+<title>Mathur & Sons Global Technologies | Business & Engineering Solutions</title>
+
+<meta name="description" content="Quality Consulting, Manufacturing Excellence, Power BI, Artificial Intelligence and Engineering Solutions. Serving India and international clients.">
+
+<meta name="theme-color" content="#0b1d33">
+
 <style>
+:root {
+  --navy: #0b1d33;
+  --blue: #1479bd;
+  --cyan: #43c6d9;
+  --light: #f3f7fb;
+  --text: #25384d;
+  --muted: #68798a;
+  --white: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
 body {
   margin: 0;
-  font-family: Arial, sans-serif;
-  background: #f3f7fc;
-  color: #173451;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  line-height: 1.7;
+}
+
+.container {
+  width: 90%;
+  max-width: 1150px;
+  margin: auto;
+}
+
+header {
+  background: white;
+  padding: 16px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 12px rgba(0,0,0,.08);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.brand {
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--navy);
+  line-height: 1.3;
+}
+
+.brand small {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: var(--blue);
+}
+
+nav {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--navy);
+  font-size: 14px;
+  font-weight: bold;
+}
+
+nav a:hover { color: var(--blue); }
+
+.menu {
+  display: none;
+  border: 0;
+  background: white;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.hero {
+  background: linear-gradient(120deg, #0b1d33, #164c73);
+  color: white;
+  padding: 105px 0;
   text-align: center;
 }
-header {
-  background: #102b4e;
-  color: white;
-  padding: 30px 15px;
+
+.hero h1 {
+  font-size: clamp(36px, 6vw, 62px);
+  line-height: 1.15;
+  margin: 10px 0;
 }
-header h1 { margin: 0; }
-header p { color: #70c1ff; }
-main { padding: 70px 20px; }
-h2 { font-size: 34px; }
-p { line-height: 1.8; }
-a {
+
+.hero h1 span { color: var(--cyan); }
+
+.hero h2 {
+  font-size: 21px;
+  font-weight: normal;
+}
+
+.hero p {
+  max-width: 750px;
+  margin: 22px auto;
+  color: #d7e5f1;
+  font-size: 17px;
+}
+
+.btn {
   display: inline-block;
-  background: #1479bd;
+  padding: 13px 25px;
+  background: var(--blue);
   color: white;
-  padding: 14px 25px;
   border-radius: 5px;
   text-decoration: none;
+  font-weight: bold;
+  margin: 8px;
 }
-footer {
-  background: #102b4e;
+
+.btn:hover { background: #0d639d; }
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid white;
+}
+
+section { padding: 75px 0; }
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-title h2 {
+  font-size: 34px;
+  color: var(--navy);
+  margin-bottom: 10px;
+}
+
+.section-title p {
+  color: var(--muted);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.about-box {
+  background: var(--light);
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.about-box h3 { color: var(--navy); }
+
+.services { background: var(--light); }
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.service-card {
+  background: white;
+  padding: 27px;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0,0,0,.05);
+  border-bottom: 3px solid var(--blue);
+  transition: .2s;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+}
+
+.service-card .icon {
+  font-size: 34px;
+}
+
+.service-card h3 {
+  color: var(--navy);
+  font-size: 19px;
+}
+
+.service-card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.service-card ul {
+  padding-left: 20px;
+  font-size: 14px;
+}
+
+.industries {
+  background: white;
+}
+
+.industry-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.industry {
+  background: var(--light);
+  padding: 25px 12px;
+  text-align: center;
+  border-radius: 9px;
+  font-weight: bold;
+  color: var(--navy);
+}
+
+.industry span {
+  display: block;
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.approach {
+  background: var(--navy);
   color: white;
-  padding: 20px;
-  margin-top: 50px;
+  text-align: center;
+}
+
+.approach h2 { color: white; }
+
+.approach p {
+  max-width: 750px;
+  margin: 15px auto;
+  color: #d2dfeb;
+}
+
+.contact {
+  background: var(--light);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+}
+
+.contact-info, .contact-form {
+  padding: 30px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0,0,0,.05);
+}
+
+.contact-info h3 { color: var(--navy); }
+
+.contact-info a {
+  color: var(--blue);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+label {
+  display: block;
+  margin: 13px 0 5px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccd7e2;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+textarea {
+  height: 120px;
+  resize: vertical;
+}
+
+button.submit {
+  border: none;
+  cursor: pointer;
+  margin-top: 18px;
+  font-size: 15px;
+}
+
+footer {
+  background: #071629;
+  color: white;
+  text-align: center;
+  padding: 28px 15px;
+}
+
+footer p { margin: 5px; }
+
+footer a { color: var(--cyan); }
+
+@media(max-width: 850px) {
+  nav {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: white;
+    padding: 20px;
+    flex-direction: column;
+    box-shadow: 0 8px 15px rgba(0,0,0,.08);
+  }
+
+  nav.open { display: flex; }
+
+  .menu { display: block; }
+
+  .service-grid { grid-template-columns: repeat(2, 1fr); }
+  .industry-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media(max-width: 600px) {
+  .about-grid, .contact-grid, .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero { padding: 75px 0; }
+
+  .hero h2 { font-size: 18px; }
+
+  .section-title h2 { font-size: 28px; }
 }
 </style>
 </head>
+
 <body>
+
 <header>
-<h1>Mathur & Sons</h1>
-<p>GLOBAL TECHNOLOGIES</p>
+<div class="container nav">
+
+<div class="brand">
+Mathur &amp; Sons
+<small>GLOBAL TECHNOLOGIES</small>
+</div>
+
+<button class="menu" id="menu" aria-label="Toggle navigation">☰</button>
+
+<nav id="navigation">
+<a href="#home">Home</a>
+<a href="#about">About Us</a>
+<a href="#services">Services</a>
+<a href="#industries">Industries</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</div>
 </header>
+
 <main>
-<h2>Innovate. Optimize. Succeed.</h2>
-<h3>Transforming Business Through Technology</h3>
+
+<section class="hero" id="home">
+<div class="container">
+
+<p>WELCOME TO MATHUR &amp; SONS GLOBAL TECHNOLOGIES</p>
+
+<h1>Innovate. <span>Optimize.</span><br>Succeed.</h1>
+
+<h2>Transforming Business Through Technology</h2>
+
 <p>
-Quality Consulting | Manufacturing Excellence |
-Power BI | Artificial Intelligence | Engineering Solutions
+Helping organizations improve quality, manufacturing
+performance, business intelligence and engineering
+through practical consulting and technology solutions.
 </p>
+
+<a class="btn" href="#services">Explore Our Services</a>
+
+<a class="btn btn-outline" href="#contact">Contact Us</a>
+
+</div>
+</section>
+
+<section id="about">
+<div class="container about-grid">
+
+<div>
+<h2>About Us</h2>
+
+<p>
+Mathur &amp; Sons Global Technologies aims to support
+businesses through quality consulting, operational
+excellence, analytics, artificial intelligence and
+engineering solutions.
+</p>
+
+<p>
+Our focus is on practical problem-solving, process
+improvement, innovation and sustainable business growth.
+</p>
+</div>
+
+<div class="about-box">
+<h3>Our Mission</h3>
+<p>
+Deliver practical and technology-driven solutions
+that help organizations improve performance.
+</p>
+
+<h3>Our Vision</h3>
+<p>
+Become a trusted partner for businesses in India
+and international markets.
+</p>
+
+<h3>Our Values</h3>
+<p>
+Integrity | Innovation | Quality | Customer Focus
+</p>
+</div>
+
+</div>
+</section>
+
+<section class="services" id="services">
+<div class="container">
+
+<div class="section-title">
+<h2>Our Services</h2>
+<p>Integrated business, engineering and technology solutions.</p>
+</div>
+
+<div class="service-grid">
+
+<div class="service-card">
+<div class="icon">✓</div>
+<h3>Quality Consulting</h3>
+<p>Improving quality systems and manufacturing performance.</p>
+<ul>
+<li>Six Sigma</li>
+<li>IATF 16949</li>
+<li>VDA 6.3</li>
+<li>Supplier Quality</li>
+<li>Quality Audits</li>
+</ul>
+</div>
+
+<div class="service-card">
+<div class="icon">⚙</div>
+<h3>Operational Excellence</h3>
+<p>Driving productivity and operational improvement.</p>
+<ul>
+<li>Lean Manufacturing</li>
+<li>Kaizen</li>
+<li>TPM and OEE</li>
+<li>Process Optimization</li>
+<li>Waste Reduction</li>
+</ul>
+</div>
+
+<div class="service-card">
+<div class="icon">▥</div>
+<h3>Business Intelligence</h3>
+<p>Converting business data into actionable insights.</p>
+<ul>
+<li>Power BI Dashboards</li>
+<li>Data Analytics</li>
+<li>DAX and Data Modeling</li>
+<li>KPI Reporting</li>
+<li>Reporting Automation</li>
+</ul>
+</div>
+
+<div class="service-card">
+<div class="icon">◎</div>
+<h3>AI &amp; Digital Transformation</h3>
+<p>Exploring intelligent technology solutions.</p>
+<ul>
+<li>Artificial Intelligence</li>
+<li>Predictive Analytics</li>
+<li>Automation</li>
+<li>Digital Transformation</li>
+<li>Machine Learning Applications</li>
+</ul>
+</div>
+
+<div class="service-card">
+<div class="icon">🔧</div>
+<h3>Engineering Solutions</h3>
+<p>Supporting technical problem-solving and engineering improvement.</p>
+<ul>
+<li>Engineering Consulting</li>
+<li>Technical Analysis</li>
+<li>Reliability Improvement</li>
+<li>Process Improvement</li>
+<li>Project Support</li>
+</ul>
+</div>
+
+<div class="service-card">
+<div class="icon">🎓</div>
+<h3>Training &amp; Development</h3>
+<p>Building organizational knowledge and capabilities.</p>
+<ul>
+<li>Quality Tools Training</li>
+<li>Six Sigma Awareness</li>
+<li>Lean Manufacturing</li>
+<li>Power BI Training</li>
+<li>Problem-Solving Workshops</li>
+</ul>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="industries" id="industries">
+<div class="container">
+
+<div class="section-title">
+<h2>Industries We Aim to Serve</h2>
+<p>Supporting industrial and technology-driven businesses.</p>
+</div>
+
+<div class="industry-grid">
+<div class="industry"><span>🚗</span>Automotive</div>
+<div class="industry"><span>🏭</span>Manufacturing</div>
+<div class="industry"><span>🚆</span>Railways &amp; Metro</div>
+<div class="industry"><span>⚙</span>Engineering</div>
+<div class="industry"><span>📊</span>Business Services</div>
+<div class="industry"><span>💻</span>Information Technology</div>
+<div class="industry"><span>🔩</span>Industrial Components</div>
+<div class="industry"><span>🌐</span>Growing Enterprises</div>
+</div>
+
+</div>
+</section>
+
+<section class="approach">
+<div class="container">
+<h2>Our Approach</h2>
+
+<p>
+Understand the challenge. Analyze the data.
+Develop practical solutions. Deliver sustainable improvement.
+</p>
+
+<p>
+Our objective is to help organizations build stronger,
+smarter and more efficient businesses.
+</p>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="container">
+
+<div class="section-title">
+<h2>Contact Us</h2>
+<p>Let's discuss your business requirements.</p>
+</div>
+
+<div class="contact-grid">
+
+<div class="contact-info">
+<h3>Mathur &amp; Sons Global Technologies</h3>
+
+<p><strong>Tagline:</strong><br>
+Innovate. Optimize. Succeed.</p>
+
+<p><strong>Business Enquiries:</strong><br>
 <a href="mailto:sanjay.mathur@msonsglobaltech.com">
-Contact Us
+sanjay.mathur@msonsglobaltech.com
 </a>
+</p>
+
+<p><strong>Website:</strong><br>
+<a href="https://msonsglobaltech.com">
+www.msonsglobaltech.com
+</a>
+</p>
+
+<p><strong>Market:</strong><br>
+India &amp; International</p>
+</div>
+
+<form class="contact-form" id="contactForm">
+
+<label for="name">Your Name</label>
+<input id="name" name="name" required>
+
+<label for="email">Your Email</label>
+<input id="email" name="email" type="email" required>
+
+<label for="service">Service Required</label>
+<select id="service" name="service" required>
+<option value="">Select a service</option>
+<option>Quality Consulting</option>
+<option>Operational Excellence</option>
+<option>Business Intelligence / Power BI</option>
+<option>AI &amp; Digital Transformation</option>
+<option>Engineering Solutions</option>
+<option>Training &amp; Development</option>
+<option>Other</option>
+</select>
+
+<label for="message">Your Message</label>
+<textarea id="message" name="message" required></textarea>
+
+<button class="btn submit" type="submit">
+Prepare Enquiry Email
+</button>
+
+<p style="font-size:12px;color:#68798a">
+This form opens your email application. It does not store or
+submit your information to a server.
+</p>
+
+</form>
+
+</div>
+</div>
+</section>
+
 </main>
+
 <footer>
-<p>© 2026 Mathur & Sons Global Technologies</p>
+<p><strong>Mathur &amp; Sons Global Technologies</strong></p>
+<p>Innovate. Optimize. Succeed.</p>
+<p>
+© <span id="year"></span> Mathur &amp; Sons Global Technologies.
+All Rights Reserved.
+</p>
 </footer>
+
+<script>
+const menu = document.getElementById("menu");
+const navigation = document.getElementById("navigation");
+
+menu.addEventListener("click", function() {
+  navigation.classList.toggle("open");
+});
+
+navigation.querySelectorAll("a").forEach(function(link) {
+  link.addEventListener("click", function() {
+    navigation.classList.remove("open");
+  });
+});
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+document.getElementById("contactForm").addEventListener(
+  "submit", function(event) {
+
+    event.preventDefault();
+
+    const name = document.getElementById("name").value;
+    const email = document.getElementById("email").value;
+    const service = document.getElementById("service").value;
+    const message = document.getElementById("message").value;
+
+    const subject = encodeURIComponent(
+      "Business Enquiry - " + service
+    );
+
+    const body = encodeURIComponent(
+      "Name: " + name + "\n" +
+      "Email: " + email + "\n" +
+      "Service: " + service + "\n\n" +
+      "Message:\n" + message
+    );
+
+    window.location.href =
+      "mailto:sanjay.mathur@msonsglobaltech.com" +
+      "?subject=" + subject + "&body=" + body;
+  }
+);
+</script>
+
 </body>
 </html>
-
